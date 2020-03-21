@@ -1,4 +1,3 @@
-# Install #
 ## Requirements ##
 - A C++17 compiler (ex: g++-9)
 - CMake 3.16 or later
