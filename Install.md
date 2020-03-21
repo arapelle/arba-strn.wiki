@@ -1,0 +1,26 @@
+# Install #
+## Requirements ##
+- A C++17 compiler (ex: g++-9)
+- CMake 3.16 or later
+
+## Quick Install ##
+There is a cmake script at the root of the project which builds the library in *Release* mode and install it (default options are used).
+```
+cd /path/to/strn
+cmake -P cmake_quick_install.cmake
+```
+
+## Custom Install ##
+### Build ###
+```
+mkdir build
+cd build
+cmake /path/to/strn
+make
+```
+
+### Install ###
+`make install`
+
+## Create a package ##
+`cpack`
