@@ -1,4 +1,4 @@
-# Includes
+## Includes
 * `<strn/string64.hpp>`
     * class `strn::string64`.
     * string literal `_s64`.
@@ -8,7 +8,7 @@
 * `<strn/hash.hpp>`
     * string literal `_hash`. (ex: `case "val"_hash:`)
 
-# Construct a string64
+## Construct a string64
 
 * Default constructor
 ```c++
@@ -34,7 +34,7 @@ strn::string64 str64(strv);
 auto str64 = "value"_s64;
 ```
 
-# Member functions of string64
+## Member functions of string64
 ```c++
 constexpr const uint&      integer() const;
 constexpr std::size_t      hash() const;
@@ -56,7 +56,7 @@ constexpr bool             operator==(const string64& rhs) const;
 constexpr bool             operator!=(const string64& rhs) const;
 constexpr bool             operator< (const string64& rhs) const;
 ```
-# Static functions of string64
+## Static functions of string64
 ```c++
 constexpr static std::size_t max_length();
 ```
