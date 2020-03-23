@@ -1,4 +1,3 @@
-## Includes
 * `<strn/string64.hpp>`
     * class `strn::string64`.
     * string literal `_s64`.
